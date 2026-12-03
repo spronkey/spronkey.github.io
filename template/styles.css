@@ -97,7 +97,7 @@ section {
 	display: inline;
 }
 
-abbr {
+abbr, dfn {
 	border-bottom: 1px dotted #666;
 	cursor: help;
 }
